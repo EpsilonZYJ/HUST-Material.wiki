@@ -7,4 +7,4 @@ Welcome to the HUST-Material wiki!
 此项目中所有文件均为各学长学姐用心整理的学习资料，仅用于参考，禁止抄袭，杜绝学术不端现象，同时禁止用于商业用途。若后期出现问题，则会下线整个项目。
 
 # 学院
-- [计算机科学与技术学院]()
+- [计算机科学与技术学院](https://github.com/EpsilonZYJ/HUST-Material/wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E4%B8%8E%E6%8A%80%E6%9C%AF)
